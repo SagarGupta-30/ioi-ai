@@ -7,7 +7,8 @@ An end-to-end, privacy-conscious, **100% free and local** Retrieval-Augmented Ge
 
 ---
 
-## Architecture Overview
+## Architecture Overview..
+
 
 IOI AI is built on a decoupled, production-hardened multi-tier architecture featuring an **Intelligent Query Router and Hybrid Retrieval Engine**. It supports two execution environments:
 
